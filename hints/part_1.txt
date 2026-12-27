@@ -1,0 +1,5 @@
+Look at the numbers on the left. Each one says how many minutes have passed since the alarm. The cost of a line is the difference to the line above it.
+---
+Do not only look at the lines of the page. The program also prints what Tariq does when a line is unclear, and what happens after the last one.
+---
+Write the differences in a list: first line, second line, third line, and what came after them. Which one is the biggest, and what would the page need so that it does not happen?

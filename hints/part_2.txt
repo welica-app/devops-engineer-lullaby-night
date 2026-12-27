@@ -1,0 +1,5 @@
+Hold three things beside each other: what changed in version 42, what is in out/app-42.zip, and what the tests looked at.
+---
+For each job in the pipeline, ask two questions. What does it look at? And what happens to the next job when it fails? The table of keys has the words for both.
+---
+Look at the job start for version 41, too. Then follow one failure through your new file: which job has to notice it, and does publish wait for that job? Which key says so?

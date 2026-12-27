@@ -1,0 +1,12 @@
+{
+ "look": {
+  "song": ["plays", "silent"],
+  "front page": ["opens", "does not open"],
+  "release": ["less than 1 hour ago", "more than 1 hour ago"],
+  "app": ["answers", "does not answer"],
+  "disk": ["has room", "full"],
+  "store": ["answers", "does not answer"],
+  "visitors": ["normal", "many"]
+ },
+ "do": {"go back": 3, "restart app": 4, "clear old logs": 4, "restart store": 4}
+}

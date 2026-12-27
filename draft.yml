@@ -1,0 +1,17 @@
+# A draft for the change, for work without an AI assistant. See guide_pipeline.md.
+jobs:
+  tests:
+    run: test
+  pack:
+    run: pack
+    needs: [tests]
+  # Starts the packed app, gives it time, and asks for a real song.
+  # A version that cannot play is always found here.
+  play-a-song:
+    run: start
+    ask: song
+    wait: 10
+    needs: [pack]
+  publish:
+    run: publish
+    needs: [tests, pack]

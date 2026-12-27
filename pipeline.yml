@@ -1,0 +1,16 @@
+# The pipeline of the lullaby service. guide_pipeline.md explains each key.
+jobs:
+  tests:
+    run: test
+  pack:
+    run: pack
+    needs: [tests]
+  start:
+    run: start
+    ask: song
+    wait: 0
+    allow_failure: true
+    needs: [pack]
+  publish:
+    run: publish
+    needs: [tests, pack, start]

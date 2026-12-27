@@ -1,0 +1,15 @@
+{
+ "story": "02:04. The songs have stopped. The alarm wakes Tariq.",
+ "state": {
+  "song": "silent",
+  "front page": "opens",
+  "release": "less than 1 hour ago",
+  "app": "answers",
+  "disk": "has room",
+  "store": "answers",
+  "visitors": "normal"
+ },
+ "rules": {
+  "go back": [{"if": {}, "then": {"song": "plays"}, "say": "the version before runs again"}]
+ }
+}
